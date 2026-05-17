@@ -1,0 +1,32 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Data — raw and intermediate files (keep .gitkeep)
+data/raw/*.xlsx
+data/raw/*.csv
+data/raw/*.parquet
+data/intermediate/*.parquet
+data/intermediate/*.csv
+
+# Outputs — Excel reports and logs (keep .gitkeep)
+outputs/*.xlsx
+outputs/*.csv
+outputs/*.png
+outputs/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+logs/*.log

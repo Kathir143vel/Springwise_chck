@@ -1,0 +1,94 @@
+{
+  "tags": [
+    {
+      "name": "AI",
+      "definition": "Algorithms and systems that learn from data to make predictions, decisions, or improve performance over time — including supervised, unsupervised, and reinforcement learning methods, and the infrastructure supporting them.\n",
+      "keywords": "Machine learning, ML, Artificial intelligence, Supervised learning, Unsupervised learning, Reinforcement learning, Neural networks, Predictive modelling, AI\n"
+    },
+    {
+      "name": "Natural Language Processing",
+      "definition": "Computational techniques that enable machines to process, understand, generate, or interact with human language in written or spoken form — including translation, summarisation, sentiment analysis, and conversational interaction.\n",
+      "keywords": "Natural language processing, NLP, NLP models, Language models, Text classification, Sentiment analysis, Text summarisation, Conversational AI, Chatbots, Speech recognition, Speech synthesis\n"
+    },
+    {
+      "name": "Computer Vision",
+      "definition": "Systems that interpret, analyse, and extract meaningful information from images, video, or real-time camera feeds — detection, segmentation, classification, tracking, or visual inspection.\n",
+      "keywords": "Computer vision, Image recognition, Object detection, Image segmentation, Visual tracking, OCR, Image classification, Video analysis, Vision transformers, Visual inspection, Edge vision, Vision-based automation\n"
+    },
+    {
+      "name": "Deep Learning",
+      "definition": "Artificial neural networks with multiple layers used to model complex patterns in data — including CNNs, RNNs, transformers, LLMs, and diffusion models — where the architecture or training approach is described as part of the system.\n",
+      "keywords": "Deep learning, Artificial Neural Networks, CNNs, Convolutional Neural Networks, Recurrent Neural Networks, RNNs, Sequential processing, Transformers, LLMs\n"
+    },
+    {
+      "name": "Cloud Computing",
+      "definition": "Delivery of computing services — storage, processing, networking, databases, software — over the internet via scalable on-demand infrastructure, including IaaS, PaaS, SaaS, serverless, and cloud-native architectures.\n",
+      "keywords": "Cloud computing, IaaS, PaaS, SaaS, Cloud infrastructure, Public cloud, Private cloud, Hybrid cloud, Cloud-native, Cloud storage, Cloud scalability, Cloud migration, Serverless\n"
+    },
+    {
+      "name": "Quantum Computing",
+      "definition": "Computation on quantum processors using qubits, superposition, entanglement, and quantum algorithms — including hardware, software, hybrid quantum-classical systems, and quantum cryptography.\n",
+      "keywords": "Quantum computing, Qubits, Superposition, Entanglement, Quantum gates, Quantum circuits, Quantum algorithms, Quantum annealing, Quantum supremacy, Quantum error correction, Hybrid quantum-classical, Quantum cryptography, Quantum machine learning, NISQ, Quantum advantage\n"
+    },
+    {
+      "name": "Blockchain",
+      "definition": "Decentralised distributed ledger systems that record transactions across a network using cryptographic techniques, consensus mechanisms, and smart contracts to ensure integrity without a central authority.\n",
+      "keywords": "Blockchain, Distributed Ledger Technology, DLT, Decentralisation, Cryptography, Consensus mechanism, Smart contracts, Proof of Work, Proof of Stake, Zero-Knowledge Proofs, Peer-to-peer network, Tokenisation\n"
+    },
+    {
+      "name": "CRISPR",
+      "definition": "CRISPR-Cas-based systems (including base editing and prime editing) that make precise, programmable modifications to DNA in living organisms.\n",
+      "keywords": "CRISPR, CRISPR-Cas9, CRISPR-Cas12, CRISPR-Cas13, Gene editing, Genome engineering, Guide RNA, gRNA, Cas9, Cas12, Cas13, CRISPR delivery systems, Base editing, Prime editing\n"
+    },
+    {
+      "name": "Bioprinting",
+      "definition": "Additive manufacturing that deposits bioinks composed of living cells and biomaterials layer-by-layer to fabricate tissue-like or organ structures with precise spatial control. Do not co-tag with 3D Printing for the same process.\n",
+      "keywords": "Bioprinting, 3D bioprinting, Bioink, Tissue engineering, Organ printing, Bioprinter hardware, Scaffold bioprinting\n"
+    },
+    {
+      "name": "Synthetic Biology",
+      "definition": "Engineering new biological function by designing genetic circuits, metabolic pathways, or organisms programmed to perform a designed biological task — including precision fermentation, directed evolution, and biomanufacturing.\n",
+      "keywords": "Synthetic biology, Biomanufacturing, Bioreactors, Microbial factories, Precision fermentation, Protein engineering, Living materials, Biofoundries, Biocatalysts, Enzymes, Engineered evolution, Biomaterials, Genetic circuits, Metabolic engineering\n"
+    },
+    {
+      "name": "3D Printing",
+      "definition": "Additive manufacturing that builds physical objects layer-by-layer from a digital design — including FDM, SLA, SLS, and emerging variants like 4D printing — as the primary production method or a key workflow step. Does not apply when the process deposits living cells; use Bioprinting instead.\n",
+      "keywords": "3D printing, Additive manufacturing, 3D printing materials, Sustainable 3D printing, Cold spray additive manufacturing, CSAM, Binderless printing, 4D printing, Rapid prototyping\n"
+    },
+    {
+      "name": "Industrial IoT",
+      "definition": "Networks of interconnected sensors, actuators, edge devices, and embedded hardware deployed in industrial, agricultural, infrastructure, or environmental contexts to collect, exchange, and act on data — enabling smart operations, predictive maintenance, and industrial automation.\n",
+      "keywords": "Industrial IoT, IIoT, Smart manufacturing, Industry 4.0, Industrial sensors, Real-time monitoring, Predictive maintenance, Digital twins, Industrial automation, Industrial robotics, Edge computing\n"
+    },
+    {
+      "name": "Digital Fabrication",
+      "definition": "Production of physical objects from digital designs using computer-controlled subtractive or formative tools — CNC machining, laser cutting, plasma cutting, waterjet cutting, or robotic fabrication.\n",
+      "keywords": "Digital fabrication, CAD, CAM, CNC machining, Laser cutting, Plasma cutting, Waterjet cutting, Robotic fabrication, Rapid prototyping, Computer-aided design, Computer-aided manufacturing\n"
+    },
+    {
+      "name": "Advanced Materials",
+      "definition": "Engineered substances with novel or enhanced mechanical, electrical, thermal, chemical, or biological properties — composites, metamaterials, nanomaterials, smart materials, and functional materials — where the material itself is a core component of the reported innovation.\n",
+      "keywords": "Advanced materials, Smart materials, Functional materials, Metamaterials, Nanomaterials, 2D materials, Graphene, Carbon nanotubes, MXenes, Quantum dots, Topological materials, High-entropy alloys, Shape memory alloys, Self-healing materials, Bioinspired materials, Biodegradable materials, Conductive polymers, Piezoelectric materials, Thermoelectric materials, Photonic crystals, Aerogels\n"
+    },
+    {
+      "name": "Satellite Imaging",
+      "definition": "Earth-observation imagery or data captured from orbit using optical, radar, multispectral, hyperspectral, or thermal sensors, used as a primary or significant data source in the reported innovation.\n",
+      "keywords": "Satellite imaging, Earth observation, Remote sensing, Multispectral imaging, Hyperspectral imaging, Thermal imaging, Synthetic Aperture Radar, SAR, Optical satellite imagery, High-resolution satellite data, GEOINT, GIS\n"
+    },
+    {
+      "name": "Photonics",
+      "definition": "Technologies that generate, control, detect, or transmit photons as the primary functional medium — lasers, LiDAR, fibre optics, photonic integrated circuits, LEDs, metalenses, and nanophotonics.\n",
+      "keywords": "Photonics, Optoelectronics, Integrated photonics, Silicon photonics, Photonic integrated circuits, PICs, Fiber optics, Optical communication, Laser technology, Photonic materials, Nanophotonics, LiDAR\n"
+    },
+    {
+      "name": "Wearables",
+      "definition": "Electronic sensors or devices worn on or attached externally to the body — smart textiles, patches, exoskeletons, biosensors — that collect, process, or transmit data in real time.\n",
+      "keywords": "Wearable technology, Smart wearables, Wearable sensors, Biometric monitoring, Smart clothing, E-textiles, Stretchable sensors\n"
+    },
+    {
+      "name": "Spatial Computing",
+      "definition": "Technologies that blend physical and digital spaces through AR, VR, or mixed-reality environments — where users interact with immersive 3D experiences using spatial mapping, tracking, and interaction systems.\n",
+      "keywords": "Spatial computing, Mixed reality, MR, Augmented reality, AR, Virtual reality, VR, Extended reality, XR"
+    }
+  ]
+}

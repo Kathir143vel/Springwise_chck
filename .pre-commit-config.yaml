@@ -1,0 +1,96 @@
+default_language_version:
+  python: python3
+fail_fast: false
+
+repos:
+  - repo: local
+    hooks:
+      - id: structure-validator
+        name: Python Project Structure Validator
+        entry: python ./.custom_hooks/structure_validator.py
+        language: system
+        types: [python]
+        pass_filenames: false
+
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-yaml
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.8.1
+    hooks:
+      - id: nbstripout
+
+  - repo: https://github.com/nbQA-dev/nbQA
+    rev: 1.9.1
+    hooks:
+      - id: nbqa-black
+        exclude: ^notebooks/
+      - id: nbqa-flake8
+        exclude: ^notebooks/
+      - id: nbqa-mypy
+        exclude: ^notebooks/
+
+  - repo: https://github.com/pycqa/isort
+    rev: 6.0.1
+    hooks:
+      - id: isort
+
+  - repo: https://github.com/psf/black
+    rev: 25.1.0
+    hooks:
+      - id: black
+        language_version: python3
+
+  - repo: https://github.com/pycqa/flake8
+    rev: 7.3.0
+    hooks:
+      - id: flake8
+        additional_dependencies:
+          - flake8-docstrings
+          - flake8-comments
+          - flake8-debugger
+          # - flake8-print
+          - flake8-builtins
+          - flake8-exceptions
+          - flake8-eradicate
+        language_version: python3
+
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v1.17.1
+    hooks:
+      - id: mypy
+        args: [--disallow-untyped-defs, --ignore-missing-imports]
+        additional_dependencies:
+          - mypy
+          - types-requests
+          - requests
+          - types-PyYAML
+          - omegaconf
+          - pydantic
+
+  - repo: https://github.com/PyCQA/bandit
+    rev: 1.8.6
+    hooks:
+      - id: bandit
+        args: ["-r", "."]
+
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        args: ["--baseline", ".secrets.baseline"]
+        types: [text]
+
+  - repo: https://github.com/trailofbits/pip-audit
+    rev: v2.9.0
+    hooks:
+      - id: pip-audit
+
+  - repo: https://github.com/bridgecrewio/checkov
+    rev: 3.2.458
+    hooks:
+      - id: checkov

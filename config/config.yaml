@@ -1,0 +1,56 @@
+# config/config.yaml
+# ==================
+# Pipeline configuration (non-secret settings).
+# All settings as simple variables - no complex derived paths.
+
+# LLM Model Configuration
+model:
+  name: "openai/gpt-4o-mini"
+  provider: "openrouter"
+  temperature: 0.0
+  max_tokens: 6000
+
+# Text Processing
+text:
+  max_body_chars: 35000
+
+# Retry / Rate-Limiting
+retry:
+  max_retries: 3
+  base_delay: 15.0
+  inter_call_delay: 2.0
+
+# Batch Processing
+batch_size: 5
+
+# Paths - all defined explicitly, no derived paths
+paths:
+  data_dir: "data"
+  intermediate_dir: "data/intermediate"
+  output_dir: "outputs"
+  taxonomy_path: "artifacts/technology.json"
+  pillar_taxonomy_path: "artifacts/taxonomy.json"
+
+  # Checkpoints (intermediate results)
+  checkpoint_preprocessing: "data/intermediate/preprocessed.xlsx"
+  checkpoint_innovation: "data/intermediate/innovation_filtered.xlsx"
+  checkpoint_quality_check: "data/intermediate/quality_checked.xlsx"
+  checkpoint_pillar: "data/intermediate/pillar_classified.xlsx"
+  checkpoint_technology: "data/intermediate/technology_tagged.xlsx"
+
+  # Final outputs
+  excel_preprocessing: "outputs/preprocessed.xlsx"
+  excel_innovation: "outputs/innovation_filtered.xlsx"
+  excel_quality_check: "outputs/quality_checked.xlsx"
+  excel_pillar: "outputs/pillar_classified.xlsx"
+  excel_technology: "outputs/technology_tagged.xlsx"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/pipeline.log"
+
+# Opik tracing
+opik:
+  enabled: true
+  project_name: "springwise-pipeline"

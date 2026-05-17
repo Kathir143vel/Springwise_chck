@@ -1,0 +1,682 @@
+{
+  "Clean Energy": {
+    "scope": "Stationary energy: renewable generation, storage, industrial efficiency, clean baseload, and grid infrastructure. Excludes transport fuels.",
+    "sub_pillars": {
+      "Renewable generation": {
+        "scope": "Electricity generation from solar, wind, hydropower, ocean energy, and supporting grid infrastructure.",
+        "keywords": [
+          "Solar PV",
+          "Photovoltaic",
+          "Offshore wind",
+          "Wind turbines",
+          "Hydropower",
+          "Tidal energy",
+          "Wave energy",
+          "Power grid",
+          "Grid tech",
+          "Transmission"
+        ]
+      },
+      "Energy storage": {
+        "scope": "Technologies that store energy: batteries, mechanical storage, hydrogen, and thermal storage systems.",
+        "keywords": [
+          "Battery storage",
+          "Lithium-ion",
+          "Sodium-ion",
+          "BESS",
+          "Redox flow",
+          "Pumped hydro",
+          "Compressed air",
+          "Thermal storage",
+          "Hydrogen storage",
+          "Metal-air battery"
+        ]
+      },
+      "Industrial energy use": {
+        "scope": "Reducing energy consumption and improving efficiency in heavy, energy-intensive industrial sectors (steel, cement, chemicals). Includes replacing fossil-fuel processes.",
+        "keywords": [
+          "Hard-to-abate",
+          "Heavy industry",
+          "Waste heat recovery",
+          "Industrial electrification",
+          "Haber-Bosch",
+          "Ammonia production",
+          "Process optimisation",
+          "Green steel",
+          "Green hydrogen for industry"
+        ]
+      },
+      "Clean baseload power": {
+        "scope": "Firm, non-intermittent low-carbon electricity: nuclear (fission and fusion), geothermal for power generation, and ocean current. Excludes solar/wind. Must relate to electricity generation, not heat.",
+        "keywords": [
+          "Nuclear fission",
+          "Nuclear fusion",
+          "Small modular reactor",
+          "SMR",
+          "Geothermal power",
+          "Ocean current energy",
+          "Osmotic energy",
+          "Firm power",
+          "Next-generation nuclear"
+        ]
+      },
+      "Energy efficiency": {
+        "scope": "Reducing energy consumption in buildings, homes, and non-industrial settings through efficiency measures, smart controls, and retrofits.",
+        "keywords": [
+          "Building energy efficiency",
+          "Heat pump",
+          "Smart meter",
+          "Energy retrofit",
+          "Insulation",
+          "LED lighting",
+          "Energy audit",
+          "Demand response",
+          "Energy performance certificate"
+        ]
+      }
+    }
+  },
+  "Conscious Consumers": {
+    "scope": "Consumer-side sustainability: retail, fashion, product choices, marketing honesty, and corporate transparency. Excludes industrial supply chains.",
+    "sub_pillars": {
+      "Sustainable retail": {
+        "scope": "Making retail operations and consumer purchasing more sustainable: green stores, sustainable packaging, and eco-conscious commerce.",
+        "keywords": [
+          "Sustainable packaging",
+          "Eco-labelling",
+          "Green retail",
+          "Sustainable e-commerce",
+          "Refillable products",
+          "Zero-waste retail",
+          "Ethical sourcing",
+          "Sustainable commerce"
+        ]
+      },
+      "Sustainable fashion": {
+        "scope": "Reducing the environmental and social impact of clothing: sustainable textiles, slow fashion, rental/resale, and ethical manufacturing.",
+        "keywords": [
+          "Slow fashion",
+          "Textile recycling",
+          "Sustainable fibres",
+          "Deadstock fabric",
+          "Clothing rental",
+          "Fashion resale",
+          "Circular fashion",
+          "Upcycled clothing",
+          "Sustainable dyeing"
+        ]
+      },
+      "Transparency and reporting": {
+        "scope": "Tools and standards enabling companies to measure, disclose, and verify their sustainability and carbon performance.",
+        "keywords": [
+          "ESG reporting",
+          "Carbon accounting",
+          "Carbon labelling",
+          "Scope 3 emissions",
+          "TCFD",
+          "GHG disclosure",
+          "Sustainability metrics",
+          "Carbon footprint analysis",
+          "Environmental disclosure",
+          "Double materiality"
+        ]
+      },
+      "Ethical marketing": {
+        "scope": "Honest, non-deceptive marketing that avoids greenwashing and promotes genuine sustainability claims.",
+        "keywords": [
+          "Greenwashing",
+          "Green claims",
+          "Sustainable advertising",
+          "Ethical branding",
+          "Consumer trust",
+          "Responsible advertising",
+          "Anti-greenwashing regulation",
+          "Substantiated claims"
+        ]
+      },
+      "Product alternatives": {
+        "scope": "Sustainable substitutes for conventional products: plant-based, vegan, or lower-impact alternatives to everyday goods.",
+        "keywords": [
+          "Plant-based",
+          "Vegan",
+          "Lab-grown",
+          "Alternative protein",
+          "Sustainable alternative",
+          "Eco-friendly product",
+          "Low-carbon product",
+          "Ethical consumption",
+          "Green product"
+        ]
+      }
+    }
+  },
+  "Circular Economy": {
+    "scope": "Keeping materials in use: reuse, recycling, circular materials, waste reduction, biomanufacturing, and carbon removal.",
+    "sub_pillars": {
+      "Scalable Reuse": {
+        "scope": "Systems and business models that extend product lifetimes through repair, refurbishment, rental, or reuse at scale.",
+        "keywords": [
+          "Product-as-a-service",
+          "Refurbishment",
+          "Repair ecosystem",
+          "Rental model",
+          "Remanufacturing",
+          "Take-back scheme",
+          "Reverse logistics",
+          "Deposit return system"
+        ]
+      },
+      "Next-generation recycling": {
+        "scope": "Advanced recycling technologies beyond conventional mechanical recycling: chemical, enzymatic, and emerging material-specific processes.",
+        "keywords": [
+          "Chemical recycling",
+          "Enzymatic recycling",
+          "Pyrolysis",
+          "Plastic-to-fuel",
+          "Textile recycling",
+          "Battery recycling",
+          "E-waste recycling",
+          "Advanced sorting",
+          "Upcycling"
+        ]
+      },
+      "Circular materials and processes": {
+        "scope": "Designing materials and industrial processes for circularity: bio-based inputs, waste-as-feedstock, and closed-loop production.",
+        "keywords": [
+          "Bio-based materials",
+          "Waste feedstock",
+          "Closed-loop manufacturing",
+          "Industrial symbiosis",
+          "Material recovery",
+          "Recyclable by design",
+          "Compostable materials",
+          "Cradle-to-cradle"
+        ]
+      },
+      "Biomanufacturing": {
+        "scope": "Using biological organisms or systems (fermentation, cell culture, enzymes) to produce materials, chemicals, or food at industrial scale.",
+        "keywords": [
+          "Precision fermentation",
+          "Fermentation",
+          "Cell culture",
+          "Mycelium",
+          "Bioreactor",
+          "Microbial production",
+          "Lab-grown meat",
+          "Cultivated protein",
+          "Bio-based chemicals",
+          "Synthetic biology"
+        ]
+      },
+      "Waste reduction": {
+        "scope": "Preventing waste at source: food waste reduction, packaging minimisation, extended producer responsibility, and zero-waste strategies.",
+        "keywords": [
+          "Food waste",
+          "Zero waste",
+          "Extended producer responsibility",
+          "EPR",
+          "Packaging reduction",
+          "Landfill diversion",
+          "Waste prevention",
+          "Surplus redistribution",
+          "Food rescue"
+        ]
+      },
+      "Carbon removal": {
+        "scope": "Technologies that actively remove CO₂ from the atmosphere or capture it at source for utilisation or storage.",
+        "keywords": [
+          "Direct air capture",
+          "DAC",
+          "BECCS",
+          "Carbon capture and storage",
+          "CCS",
+          "Carbon capture and utilisation",
+          "CCU",
+          "Enhanced rock weathering",
+          "Alkalinisation",
+          "CO2 conversion",
+          "Carbon sequestration"
+        ]
+      }
+    }
+  },
+  "Diverse Nature": {
+    "scope": "Protecting and restoring natural ecosystems: biodiversity, pollution, deforestation, habitat, and regenerative land use.",
+    "sub_pillars": {
+      "Biodiversity monitoring": {
+        "scope": "Technologies and methods for measuring, tracking, and assessing biodiversity and ecosystem health.",
+        "keywords": [
+          "Species monitoring",
+          "eDNA",
+          "Remote sensing for biodiversity",
+          "Biodiversity assessment",
+          "Ecosystem health indicators",
+          "Wildlife tracking",
+          "Bioacoustics",
+          "Satellite biodiversity"
+        ]
+      },
+      "Nature-related transparency": {
+        "scope": "Frameworks and tools for companies to disclose and manage their nature-related risks and impacts (e.g. TNFD).",
+        "keywords": [
+          "TNFD",
+          "Nature disclosure",
+          "Biodiversity risk",
+          "Ecosystem services valuation",
+          "Natural capital accounting",
+          "Nature-related financial disclosure",
+          "Ecological footprint",
+          "Deforestation-free supply chain"
+        ]
+      },
+      "Plastic waste and microplastics": {
+        "scope": "Tackling plastic pollution across its lifecycle: prevention, cleanup, alternatives, and microplastic contamination.",
+        "keywords": [
+          "Microplastics",
+          "Ocean plastic",
+          "Plastic pollution",
+          "Plastic alternatives",
+          "Marine litter",
+          "Plastic-free packaging",
+          "Plastic cleanup",
+          "Biodegradable plastic",
+          "Plastic recycling"
+        ]
+      },
+      "Non-greenhouse gas pollution": {
+        "scope": "Reducing non-CO₂ environmental pollution: NOx, SOx, heavy metals, chemical pollutants, and other harmful emissions.",
+        "keywords": [
+          "NOx emissions",
+          "SOx",
+          "Heavy metals",
+          "Air quality",
+          "Chemical pollution",
+          "Nitrogen pollution",
+          "Particulate matter",
+          "Industrial emissions",
+          "Toxic waste",
+          "Pollutant monitoring"
+        ]
+      },
+      "Deforestation": {
+        "scope": "Preventing and reversing deforestation: monitoring, policy compliance, reforestation, and sustainable land use.",
+        "keywords": [
+          "Deforestation monitoring",
+          "Reforestation",
+          "Forest conservation",
+          "REDD+",
+          "Illegal logging",
+          "Zero-deforestation",
+          "Afforestation",
+          "Forest carbon sinks",
+          "Satellite forest monitoring"
+        ]
+      },
+      "Urban greening": {
+        "scope": "Integrating nature into urban environments: green infrastructure, trees, parks, and biodiversity in cities.",
+        "keywords": [
+          "Green roofs",
+          "Green walls",
+          "Urban trees",
+          "Urban parks",
+          "Urban biodiversity",
+          "Nature-based solutions",
+          "Urban heat island",
+          "Green corridors",
+          "Urban forestry",
+          "Biophilic design"
+        ]
+      },
+      "Habitat conservation": {
+        "scope": "Protecting and restoring natural habitats for wildlife: marine, freshwater, and terrestrial ecosystems.",
+        "keywords": [
+          "Marine protected areas",
+          "Wetland restoration",
+          "Coral reef",
+          "Habitat fragmentation",
+          "Wildlife corridors",
+          "Ecosystem restoration",
+          "Protected areas",
+          "Ocean conservation",
+          "Peatland restoration"
+        ]
+      },
+      "Rewilding": {
+        "scope": "Large-scale restoration of wild ecosystems by reintroducing species and removing human pressures to allow natural recovery.",
+        "keywords": [
+          "Species reintroduction",
+          "Apex predator reintroduction",
+          "Passive rewilding",
+          "Trophic cascade",
+          "Landscape-scale restoration",
+          "Beaver reintroduction",
+          "Wolf reintroduction",
+          "Natural regeneration"
+        ]
+      },
+      "Regenerative farming": {
+        "scope": "Farming practices that restore soil health, increase biodiversity, and sequester carbon while maintaining food production.",
+        "keywords": [
+          "Regenerative agriculture",
+          "Cover cropping",
+          "Agroforestry",
+          "Soil health",
+          "Carbon sequestration in soil",
+          "Reduced tillage",
+          "Crop rotation",
+          "Composting",
+          "Food security",
+          "Sustainable land management"
+        ]
+      }
+    }
+  },
+  "Sustainable Infrastructure": {
+    "scope": "Decarbonising and future-proofing built systems: buildings, transport, supply chains, construction, water, and climate resilience.",
+    "sub_pillars": {
+      "Built environment": {
+        "scope": "Reducing the carbon footprint of buildings through low-carbon design, smart systems, and retrofitting.",
+        "keywords": [
+          "Net-zero building",
+          "Passive house",
+          "Green building",
+          "Smart building",
+          "LEED",
+          "BREEAM",
+          "Building retrofit",
+          "Urban planning",
+          "Embodied carbon",
+          "Building decarbonisation"
+        ]
+      },
+      "Transport": {
+        "scope": "Decarbonising movement of people and goods: EVs, alternative fuels, public transit, and logistics.",
+        "keywords": [
+          "Electric vehicle",
+          "EV",
+          "Sustainable aviation fuel",
+          "SAF",
+          "Green hydrogen transport",
+          "Public transit",
+          "E-bike",
+          "Last-mile delivery",
+          "Rail electrification",
+          "Zero-emission shipping",
+          "Green ammonia shipping"
+        ]
+      },
+      "Supply chains": {
+        "scope": "Making supply chains more sustainable, transparent, and resilient: decarbonisation, traceability, and green procurement.",
+        "keywords": [
+          "Supply chain decarbonisation",
+          "Scope 3 emissions",
+          "Supply chain transparency",
+          "Sustainable procurement",
+          "Green logistics",
+          "Carbon footprint tracking",
+          "Traceability",
+          "Supplier sustainability"
+        ]
+      },
+      "Construction materials": {
+        "scope": "Low-carbon and sustainable alternatives to conventional construction materials, and greening cement, steel, and concrete.",
+        "keywords": [
+          "Green cement",
+          "Low-carbon concrete",
+          "Green steel",
+          "Timber construction",
+          "Mass timber",
+          "CLT",
+          "Recycled construction materials",
+          "Embodied carbon materials",
+          "Geopolymer cement",
+          "Carbon-cured concrete"
+        ]
+      },
+      "Water and sanitation": {
+        "scope": "Securing clean water supply and safe sanitation: purification, conservation, infrastructure, and wastewater treatment.",
+        "keywords": [
+          "Water purification",
+          "Wastewater treatment",
+          "Water recycling",
+          "Desalination",
+          "Water scarcity",
+          "Sanitation",
+          "Water infrastructure",
+          "Water quality",
+          "Smart water management",
+          "Groundwater"
+        ]
+      },
+      "Climate adaptation": {
+        "scope": "Adjusting infrastructure and systems to withstand current and future climate impacts: floods, drought, extreme heat, and sea-level rise.",
+        "keywords": [
+          "Climate resilience",
+          "Flood defence",
+          "Drought-resistant",
+          "Sea-level rise adaptation",
+          "Heatwave preparedness",
+          "Climate risk modelling",
+          "Resilient infrastructure",
+          "Disaster preparedness",
+          "Nature-based adaptation"
+        ]
+      }
+    }
+  },
+  "Responsible Connectivity": {
+    "scope": "The ethical and environmental dimensions of digital technology: responsible AI, computing sustainability, digital access, cybersecurity, and information integrity.",
+    "sub_pillars": {
+      "Responsible AI": {
+        "scope": "Ensuring AI systems are fair, transparent, explainable, and governed responsibly to avoid harm and bias.",
+        "keywords": [
+          "AI ethics",
+          "Algorithmic fairness",
+          "Explainable AI",
+          "AI bias",
+          "AI governance",
+          "AI regulation",
+          "Trustworthy AI",
+          "Human-in-the-loop",
+          "Algorithmic transparency",
+          "AI accountability"
+        ]
+      },
+      "Environmental impact of computing": {
+        "scope": "Reducing the carbon and resource footprint of digital infrastructure: data centres, AI workloads, hardware, and cloud computing.",
+        "keywords": [
+          "Data centre efficiency",
+          "AI energy consumption",
+          "Green computing",
+          "PUE",
+          "Carbon-neutral data centre",
+          "Liquid cooling",
+          "Sustainable hardware",
+          "Energy-efficient algorithms",
+          "Green cloud"
+        ]
+      },
+      "Digital empowerment": {
+        "scope": "Expanding access to digital tools and connectivity for underserved populations to drive economic and social inclusion.",
+        "keywords": [
+          "Digital inclusion",
+          "Digital literacy",
+          "Internet access",
+          "Off-grid connectivity",
+          "Financial inclusion",
+          "Tech for good",
+          "Digital divide",
+          "Affordable connectivity",
+          "Digital skills"
+        ]
+      },
+      "Cybersecurity": {
+        "scope": "Protecting digital systems, data, and infrastructure from cyber threats and attacks.",
+        "keywords": [
+          "Cyber threats",
+          "Network security",
+          "Data protection",
+          "Encryption",
+          "Zero trust",
+          "Ransomware",
+          "Threat detection",
+          "Cyber resilience",
+          "Endpoint security",
+          "Cloud security"
+        ]
+      },
+      "IoT and Robotics": {
+        "scope": "Connected devices and autonomous systems: IoT networks, industrial robotics, cobots, and edge computing.",
+        "keywords": [
+          "Internet of Things",
+          "IIoT",
+          "Industrial automation",
+          "Cobots",
+          "Edge computing",
+          "Smart sensors",
+          "Robotics",
+          "Embodied AI",
+          "Robotic process automation",
+          "Wireless sensor networks"
+        ]
+      },
+      "Information hygiene": {
+        "scope": "Combating misinformation and disinformation through detection, fact-checking, and media literacy.",
+        "keywords": [
+          "Misinformation",
+          "Disinformation",
+          "Fake news",
+          "Fact-checking",
+          "Media literacy",
+          "Information verification",
+          "Deepfake detection",
+          "Content moderation",
+          "Source credibility"
+        ]
+      },
+      "Space junk": {
+        "scope": "Preventing and removing man-made debris in Earth's orbit to preserve safe and sustainable space operations.",
+        "keywords": [
+          "Space debris",
+          "Orbital debris",
+          "Active debris removal",
+          "ADR",
+          "Space traffic management",
+          "Debris tracking",
+          "Collision avoidance",
+          "Satellite deorbit",
+          "Space sustainability"
+        ]
+      }
+    }
+  },
+  "Healthy Society": {
+    "scope": "Innovations that improve human health, wellbeing, and equity: environmental health, medicine, digital health, mental health, education, and inclusion.",
+    "sub_pillars": {
+      "Environmental health": {
+        "scope": "Addressing environmental determinants of human health: air pollution, toxic chemicals, extreme heat, and climate-sensitive diseases.",
+        "keywords": [
+          "Air pollution health",
+          "PM2.5",
+          "Particulate matter",
+          "Toxic chemicals",
+          "Extreme heat",
+          "Heat stress",
+          "Climate-sensitive disease",
+          "Antimicrobial resistance",
+          "Soil contamination",
+          "Public health environment"
+        ]
+      },
+      "Ageing population": {
+        "scope": "Innovations helping health and social care systems manage the growing elderly population and age-related conditions.",
+        "keywords": [
+          "Elderly care",
+          "AgeTech",
+          "Longevity",
+          "Dementia care",
+          "Age-related disease",
+          "Geriatric care",
+          "Assisted living",
+          "Remote care for elderly",
+          "Healthy ageing"
+        ]
+      },
+      "Medical breakthroughs": {
+        "scope": "Transformative advances in treatment and disease understanding: gene therapy, immunotherapy, precision medicine, and novel drug development.",
+        "keywords": [
+          "Gene therapy",
+          "CRISPR",
+          "Immunotherapy",
+          "mRNA",
+          "Precision medicine",
+          "Regenerative medicine",
+          "Stem cell therapy",
+          "Drug discovery",
+          "AI drug discovery",
+          "Nanomedicine"
+        ]
+      },
+      "Digital health": {
+        "scope": "Using digital technology to improve healthcare delivery, patient monitoring, and health outcomes.",
+        "keywords": [
+          "Telemedicine",
+          "Remote patient monitoring",
+          "Electronic health records",
+          "Digital therapeutics",
+          "Health apps",
+          "Telehealth",
+          "Digital biomarkers",
+          "Virtual wards",
+          "AI diagnostics",
+          "Health informatics"
+        ]
+      },
+      "Mental health": {
+        "scope": "Innovations to prevent, treat, or manage mental health conditions and promote psychological wellbeing.",
+        "keywords": [
+          "Mental health treatment",
+          "Depression",
+          "Anxiety",
+          "Cognitive behavioural therapy",
+          "CBT",
+          "Mindfulness",
+          "Digital mental health",
+          "Mental wellness app",
+          "Psychological wellbeing",
+          "Stress management"
+        ]
+      },
+      "Education": {
+        "scope": "Improving learning quality, access, and effectiveness through technology and innovative pedagogy.",
+        "keywords": [
+          "EdTech",
+          "Online learning",
+          "Adaptive learning",
+          "Gamification",
+          "Skills development",
+          "Virtual classroom",
+          "AI tutoring",
+          "Digital curriculum",
+          "Lifelong learning",
+          "Skills gaps"
+        ]
+      },
+      "Diversity and inclusion": {
+        "scope": "Increasing participation of underrepresented groups in economic, social, and public life through equitable systems and practices.",
+        "keywords": [
+          "Gender equality",
+          "Racial equity",
+          "Disability inclusion",
+          "LGBTQ+ inclusion",
+          "Unconscious bias",
+          "Inclusive workplace",
+          "Diversity training",
+          "Pay gap",
+          "Intersectionality",
+          "Equity"
+        ]
+      }
+    }
+  }
+}
